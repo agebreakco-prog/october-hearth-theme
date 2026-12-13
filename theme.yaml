@@ -1,0 +1,15 @@
+name: Hearth
+author: Pajaron OU
+description: Warm cafe and studio theme with menu, about and contact pages.
+homepage: https://agebreak.co
+version: 1.0.0
+form:
+  fields:
+    site_name:
+      label: Site name
+      type: text
+      default: Hearth
+    accent:
+      label: Accent color
+      type: colorpicker
+      default: "#be7850"
